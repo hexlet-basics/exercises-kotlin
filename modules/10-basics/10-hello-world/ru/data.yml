@@ -1,5 +1,5 @@
 ---
-name: Введение
+name: Первая программа
 tips:
   - |
     [Обзор синтаксиса Kotlin](https://kotlinlang.org/docs/basic-syntax.html)
